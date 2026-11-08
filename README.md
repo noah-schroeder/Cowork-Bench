@@ -3,7 +3,7 @@
 Results from the Cowork bench: which local models do a portfolio manager's work best inside MyRA Cowork.
 A static site (no build step, no dependencies) for GitHub Pages.
 
-### Note that this is fully vibe coded
+> **⚠️ Note: this is fully vibe coded.**
 
 ## Updating the results
 
